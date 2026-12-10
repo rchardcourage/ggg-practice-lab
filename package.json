@@ -1,0 +1,11 @@
+{
+  "name": "ggg-practice-lab",
+  "version": "0.1.0",
+  "description": "QA practice lab: a mock GGG-style live auction app with planted bugs",
+  "private": true,
+  "scripts": {
+    "start": "node app/server.js",
+    "test": "node --test tests/"
+  },
+  "engines": { "node": ">=20" }
+}
